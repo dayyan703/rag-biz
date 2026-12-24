@@ -1,0 +1,17 @@
+
+# Application and configuration
+streamlit
+python-dotenv
+pydantic
+
+# Data analytics
+pandas
+numpy
+openpyxl
+plotly
+
+# Database
+sqlalchemy
+
+# Testing
+pytest
