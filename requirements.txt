@@ -3,6 +3,7 @@
 streamlit
 python-dotenv
 pydantic
+requests
 
 # Data analytics
 pandas
