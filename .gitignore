@@ -15,6 +15,7 @@ venv/
 
 # Private data
 data/documents/*
+!data/documents/.gitkeep
 data/datasets/*
 data/processed/*
 

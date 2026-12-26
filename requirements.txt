@@ -16,3 +16,8 @@ sqlalchemy
 
 # Testing
 pytest
+
+# Document processing
+langchain-community
+pypdf
+docx2txt
