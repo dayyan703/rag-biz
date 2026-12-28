@@ -23,8 +23,10 @@ OLLAMA_BASE_URL = os.getenv(
     "http://localhost:11434"
 )
 
-# Embedding Configuration
-EMBEDDING_PROVIDER = os.getenv("EMBEDDING_PROVIDER", "")
+# Gemini Embedding Configuration
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
+EMBEDDING_PROVIDER = os.getenv("EMBEDDING_PROVIDER", "gemini")
+EMBEDDING_MODEL = os.getenv("EMBEDDING_MODEL", "")
 
 # Application Configuration
 APP_ENV = os.getenv("APP_ENV", "development")
