@@ -5,7 +5,7 @@ python-dotenv
 pydantic
 requests
 
-# Data analytics
+# analysis
 pandas
 numpy
 openpyxl
@@ -21,3 +21,6 @@ pytest
 langchain-community
 pypdf
 docx2txt
+
+#Text splitting
+langchain-text-splitters
