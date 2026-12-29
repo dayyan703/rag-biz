@@ -24,3 +24,6 @@ docx2txt
 
 #Text splitting
 langchain-text-splitters
+
+#Vector database
+chromadb

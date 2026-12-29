@@ -20,7 +20,7 @@ data/datasets/*
 data/processed/*
 
 # Vector database
-vector_store/
+/vector_store/
 
 # Jupyter
 .ipynb_checkpoints/
