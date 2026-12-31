@@ -50,3 +50,22 @@ def add_documents_to_collection(documents):
     )
 
     return len(documents)
+
+def search_documents(query, n_results=3):
+    """Search for relevant document chunks using semantic similarity."""
+
+    collection = get_chroma_collection()
+
+    # Generate embedding for the user's query
+    query_embedding = generate_embeddings(
+        [query],
+        task_type="RETRIEVAL_QUERY"
+    )
+
+    # Search ChromaDB for similar document chunks
+    results = collection.query(
+        query_embeddings=query_embedding,
+        n_results=n_results
+    )
+
+    return results
